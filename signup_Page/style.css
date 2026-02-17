@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f2f2f2;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* LEFT SIDE */
+.left {
+    width: 40%;
+    background-color: #0d3b75;
+    color: white;
+    padding: 100px 50px;
+}
+
+.left h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.left p {
+    font-size: 20px;
+}
+
+/* RIGHT SIDE */
+.right {
+    width: 60%;
+    background: white;
+    padding: 60px 80px;
+}
+
+.right h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.right h1 {
+    color: #0d3b75;
+    margin-bottom: 20px;
+}
+
+.social-buttons {
+    margin-bottom: 20px;
+}
+
+.google {
+    background-color: #0d3b75;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-right: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.apple {
+    background-color: white;
+    border: 1px solid #0d3b75;
+    color: #0d3b75;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+form input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.signup-btn {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #0d3b75;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.signup-btn:hover {
+    background-color: #092a55;
+}
+
+.terms {
+    margin-top: 15px;
+    font-size: 12px;
+}
+
+.terms a {
+    color: #0d3b75;
+    text-decoration: none;
+}
